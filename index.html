@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Portfolio | Lâm Đỗ Khắc</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Background Animation -->
+    <div class="background-animation"></div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">Lâm Đỗ Khắc</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <button id="darkToggle">🌙</button>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1><span id="typing"></span></h1>
+        <p>Building Secure & Modern Web Applications</p>
+        <button onclick="scrollToSection('projects')">Explore Projects</button>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+            I am an IT student passionate about Cybersecurity and Web Development.
+            I focus on building secure, responsive and modern applications.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+        <h2>Skills</h2>
+
+        <div class="skill-bar">
+            <p>HTML</p>
+            <div class="bar"><div class="progress" style="width:90%"></div></div>
+        </div>
+
+        <div class="skill-bar">
+            <p>CSS</p>
+            <div class="bar"><div class="progress" style="width:85%"></div></div>
+        </div>
+
+        <div class="skill-bar">
+            <p>JavaScript</p>
+            <div class="bar"><div class="progress" style="width:75%"></div></div>
+        </div>
+
+        <div class="skill-bar">
+            <p>Python</p>
+            <div class="bar"><div class="progress" style="width:70%"></div></div>
+        </div>
+
+        <div class="skill-bar">
+            <p>C Programming</p>
+            <div class="bar"><div class="progress" style="width:80%"></div></div>
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Password Strength Checker</h3>
+            <input type="password" id="passwordInput" placeholder="Enter password">
+            <p id="strengthResult"></p>
+        </div>
+
+        <div class="project">
+            <h3>Malware Analysis Demo</h3>
+            <p>Static & Dynamic analysis simulation project concept.</p>
+        </div>
+
+        <div class="project">
+            <h3>Simple Web Scanner</h3>
+            <p>Basic vulnerability scanning concept demonstration.</p>
+        </div>
+
+    </section>
+
+    <!-- LOGIN DEMO -->
+    <section class="section">
+        <h2>Secure Login Demo</h2>
+
+        <div class="login-box">
+            <input type="text" id="username" placeholder="Username">
+            <input type="password" id="loginPassword" placeholder="Password">
+            <button onclick="fakeLogin()">Login</button>
+            <p id="loginMessage"></p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Lâm Đỗ Khắc | Secure Portfolio</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
